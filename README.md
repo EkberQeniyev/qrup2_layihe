@@ -18,6 +18,7 @@ Bu layihədə `qrup2_sifarisler.csv` verilənlər bazası əsasında məlumatlar
 - `qrafik2_seher_catdirilma.png` — Şəhər üzrə çatdırılma müddətinin paylanması qrafiki
 - `qrafik3_mesafe_muddet.png` — Məsafə və çatdırılma müddəti arasındakı əlaqə qrafiki
 - `requirements.txt` — istifadə olunan Python kitabxanaları
+- `Qrup2_Layihe_reportu.pdf`- layihəmizin reportu
 
 ## İstifadə olunan alət və kitabxanalar
 Pandas, NumPy, Matplotlib, Scikit-learn, Seaborn, OpenPyXL
