@@ -20,6 +20,6 @@ Bu layihədə `qrup2_sifarisler.csv` verilənlər bazası əsasında məlumatlar
 - `requirements.txt` — istifadə olunan Python kitabxanaları
 
 ## İstifadə olunan alət və kitabxanalar
-Pandas, Matplotlib, Scikit-learn, Seaborn, OpenPyXL
+Pandas, NumPy, Matplotlib, Scikit-learn, Seaborn, OpenPyXL
 ## Qeyd
 Kodların yoxlanılması və sənədləşdirmə prosesində köməkçi olaraq süni intellektdən (Gemini) istifadə edilmişdir.
